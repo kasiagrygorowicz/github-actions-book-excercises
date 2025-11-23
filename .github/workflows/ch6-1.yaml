@@ -8,3 +8,6 @@ jobs:
     steps:
       - name: 'Print run URL'
         run: echo "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+      - name: 'Check OS'
+        run: |
+          echo "Runner OS: ${{ runner.os }}"
